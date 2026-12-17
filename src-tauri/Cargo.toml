@@ -1,0 +1,21 @@
+[package]
+name = "mediassist-ai"
+version = "1.0.0"
+description = "MediAssist AI — Logiciel médical intelligent pour Windows 10 et Windows 11"
+authors = ["MediAssist AI"]
+edition = "2021"
+
+[lib]
+name = "mediassist_ai_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-notification = "2"
+tauri-plugin-updater = "2"
+tauri-plugin-window-state = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

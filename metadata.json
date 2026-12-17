@@ -1,0 +1,6 @@
+{
+  "name": "MediAssist AI",
+  "description": "Logiciel médical intelligent tout-en-un pour la gestion de cabinet médical, patients, rendez-vous, consultations, ordonnances, facturation et assistant IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
